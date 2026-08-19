@@ -1,4 +1,4 @@
-# 🇨🇴 Colombia Responde
+# Colombia Responde
 
 ## 🤖 Agente de IA para emergencias y solidaridad en Colombia
 
